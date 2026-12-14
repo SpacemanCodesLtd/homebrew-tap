@@ -1,9 +1,9 @@
 cask "orbit-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.7.1"
-  sha256 arm:   "7ca97826fbee6f48d7c9d5f376420badb92bc9f9006dadf2a836b6bebf70949b",
-         intel: "64d9b207dec67b0bafbe612a47c36a4e996cd2d69bb1d4e2402234655348411d"
+  version "0.7.2"
+  sha256 arm:   "633644edde875818385ea5b34f6e0b23622c574de93f240e1f9c8e3a570e8124",
+         intel: "7a6178ed653ec5c275b7960f8125b1d621c67f80ea350b884679cfbf73abc219"
 
   url "https://updates.orbitdesktop.com/Orbit-#{version}-#{arch}.dmg"
   name "Orbit"
